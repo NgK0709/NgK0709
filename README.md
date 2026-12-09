@@ -8,7 +8,7 @@ Always eager to learn, I’m deeply interested in **software design**, **game de
 ## 🧠 About Me
 - 💻 Developer and **DevOps apprentice**, focused on creating meaningful and efficient solutions.  
 - 🚀 Always learning new technologies and improving existing projects.  
-- 🎓 Currently a **3rd-year Master’s student at SUPINFO Tours Nord**.  
+- 🎓 Currently a **4rd-year Master’s student at SUPINFO Tours Nord**.  
 - 🧗‍♂️ Passionate about **climbing, volleyball, and sports in general** — they keep me motivated and balanced.  
 - ☕ Not a coffee addict, but definitely a clean-code enthusiast and architecture nerd.
 
